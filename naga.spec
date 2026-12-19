@@ -3,7 +3,7 @@
 
 Name:           naga
 Version:        3.0
-Release:        3.%{svnrel}svn.0%{?dist}
+Release:        3.%{svnrel}svn.1%{?dist}
 Summary:        Simplified Java NIO asynchronous sockets
 
 
@@ -54,7 +54,7 @@ This package contains the API documentation for %{name}.
 
 %prep
 %setup -q -n %{name}
-%patch0 -p1 -b .encoding
+%patch 0 -p1 -b .encoding
 
 find -name '*.class' -exec rm -f '{}' \;
 find -name '*.jar' -exec rm -f '{}' \;
